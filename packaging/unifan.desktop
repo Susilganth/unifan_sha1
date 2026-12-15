@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=UniFan
+Comment=Universal Linux Laptop Fan Control
+Exec=/opt/unifan/venv/bin/unifan
+Icon=utilities-system-monitor
+Terminal=false
+Type=Application
+Categories=System;Utility;HardwareSettings;
+Keywords=fan;thermal;cooling;nbfc;hwmon;

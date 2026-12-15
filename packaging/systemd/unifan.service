@@ -1,0 +1,14 @@
+[Unit]
+Description=UniFan Universal Linux Laptop Fan Control Daemon
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/opt/unifan/venv/bin/unifan-daemon
+Restart=on-failure
+RestartSec=3
+RuntimeDirectory=unifan
+RuntimeDirectoryMode=0755
+
+[Install]
+WantedBy=multi-user.target

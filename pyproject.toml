@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unifan"
+version = "0.1.0"
+description = "Generalized Linux Laptop Fan Control with multi-backend hardware abstraction (hwmon, ThinkPad ACPI, NBFC-Linux, ACPI Platform Profiles)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = [
+    "customtkinter>=5.2.0",
+    "psutil>=5.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+]
+
+[project.scripts]
+unifan = "unifan.cli:main_gui"
+unifan-daemon = "unifan.daemon:main"
+unifan-ctl = "unifan.cli:main_ctl"
+
+[tool.setuptools.packages.find]
+include = ["unifan*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
