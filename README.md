@@ -152,3 +152,10 @@ sudo rm -f /usr/local/bin/unifan /usr/local/bin/unifan-ctl
 sudo rm -rf /opt/unifan
 sudo systemctl daemon-reload
 ```
+
+---
+
+## Acknowledgments
+
+Inspired by [ROHANSHAJ/LaptopFanControl-with-NBFC-for-linux](https://github.com/ROHANSHAJ/LaptopFanControl-with-NBFC-for-linux), extended into a generalized, distro-agnostic, multi-backend fan control solution for Linux laptops.
+
